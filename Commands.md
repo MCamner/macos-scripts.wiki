@@ -7,6 +7,10 @@ mqlaunch
 mqlaunch help
 mqlaunch commands
 mqlaunch doctor
+mqlaunch dashboard
+mqlaunch pulse
+mqlaunch next
+mqlaunch palette
 mqlaunch review
 mqlaunch ui
 mqlaunch ask "question"
@@ -20,5 +24,9 @@ Useful scripts:
 tools/scripts/doctor.sh
 tools/scripts/scan.sh
 terminal/release/mq-release-check.sh
-tools/release.sh
+release.sh
 ```
+
+Every command, with flags:
+[docs/COMMANDS.md](https://github.com/MCamner/macos-scripts/blob/main/docs/COMMANDS.md).
+Every script: [[Command-Reference]].

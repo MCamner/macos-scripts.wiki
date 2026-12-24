@@ -6,9 +6,22 @@ Recommended release flow:
 git status
 ./tools/scripts/doctor.sh
 ./terminal/release/mq-release-check.sh
-./tools/release.sh --dry-run <version>
-./tools/release.sh <version>
+./release.sh --dry-run <version>
+./release.sh <version>
 ```
+
+`release.sh` pushes a `release/v<version>` branch and opens a pull request. It
+does not tag or push to `main`. After the pull request is merged:
+
+```bash
+git checkout main && git pull --ff-only origin main
+git tag -a v<version> -m "v<version>"
+git push origin v<version>
+./release.sh --publish-wiki <version>
+```
+
+`--publish-wiki` updates [[Command-Reference]] and only runs from the tagged
+commit.
 
 Before release, verify:
 

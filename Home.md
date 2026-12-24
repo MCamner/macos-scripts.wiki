@@ -27,6 +27,7 @@ Core areas:
 * [[Getting-Started]]
 * [[MQLaunch]]
 * [[Commands]]
+* [[Command-Reference]]
 * [[Release-Flow]]
 * [[Troubleshooting]]
 * [[Architecture]]

@@ -1,15 +1,7 @@
 # Roadmap
 
-Planned improvements:
+The roadmap is kept in the repository:
+[ROADMAP.md](https://github.com/MCamner/macos-scripts/blob/main/ROADMAP.md).
 
-* command discovery
-* stronger release validation
-* README quality checks
-* GitHub Pages detection
-* project type detection
-* script/tool discovery
-* wiki suggestion generator
-* roadmap suggestion generator
-* safe patch suggestions
-* positioning report
-* screenshot/docs checklist
+Released and unreleased changes:
+[CHANGELOG.md](https://github.com/MCamner/macos-scripts/blob/main/CHANGELOG.md).
