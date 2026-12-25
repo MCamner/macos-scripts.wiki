@@ -2,16 +2,21 @@
 
 MQLaunch is the main terminal command surface for macos-scripts.
 
-It groups workflows into clear menus:
+Run `mqlaunch` to open the Main Menu:
 
-* Core
-* Dev
-* Tools
+* Workflows
 * System
-* Network
-* Performance
-* AI prompts
+* Git
 * Release
+* Dev
+* Repos
+* MQ HAL
+* Agent
+* MQ Obsidian
+* Recommendations
+
+Performance and Network are also on the Main Menu, as `p` and `n`. Type `/` for
+the command palette and `?` for the help index.
 
 Main launcher:
 
@@ -22,8 +27,15 @@ Main launcher:
 Useful commands:
 
 ```bash
-mqlaunch help
-mqlaunch commands
-mqlaunch doctor
-mqlaunch ask "question"
+mqlaunch help             # command index
+mqlaunch palette          # fuzzy search across every command
+mqlaunch doctor           # environment check
+mqlaunch dashboard        # MQ Stack Control Center in the terminal
+mqlaunch pulse            # read-only operator cockpit
+mqlaunch next             # the single next action
+mqlaunch ask "question"   # ask about the repo
 ```
+
+See [[Commands]] for more, or
+[docs/COMMANDS.md](https://github.com/MCamner/macos-scripts/blob/main/docs/COMMANDS.md)
+for every command and flag.
